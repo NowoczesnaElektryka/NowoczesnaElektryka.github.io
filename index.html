@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Dejanex | Nowoczesne Usługi Elektryczne</title>
+  <meta name="description" content="Dejanex — instalacje elektryczne, modernizacje, smart home, automatyka bram, domofony i monitoring. Solidnie i porządnie: Policzna, Czarnolas, Zwoleń, Kozienice, Pionki, Radom, Puławy, Lublin i okolice.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://NowoczesnaElektryka.github.io/">
+  <meta property="og:title" content="Dejanex | Nowoczesne Usługi Elektryczne">
+  <meta property="og:description" content="Solidne instalacje elektryczne, smart home, automatyka bram, domofony i monitoring. Trwałość na lata.">
+  <meta property="og:image" content="https://NowoczesnaElektryka.github.io/preview.png">
+  <meta property="og:image:alt" content="Dejanex — Nowoczesne Usługi Elektryczne oraz kod QR do strony">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('dejanex-theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#start" data-tab="start">
+        <span class="brand-logo-wrap"><img class="brand-logo" src="assets/logo.png" alt="Dejanex — Nowoczesne Usługi Elektryczne"></span>
+      </a>
+
+      <nav class="nav" aria-label="Nawigacja główna">
+        <button type="button" class="nav-link is-active" data-tab="start" aria-current="page">Start</button>
+        <button type="button" class="nav-link" data-tab="realizacje">Realizacje</button>
+        <button type="button" class="nav-link" data-go-contact>Kontakt</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Przełącz tryb jasny i ciemny" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 15.4A8.5 8.5 0 0 1 8.6 3.7a8.5 8.5 0 1 0 11.7 11.7Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0-5h0v2h0V2Zm0 20v-2h0v2ZM4.9 4.9l1.4 1.4-1.4-1.4Zm12.8 12.8 1.4 1.4-1.4-1.4ZM2 12h2H2Zm18 0h2h-2ZM4.9 19.1l1.4-1.4-1.4 1.4Zm12.8-12.8 1.4-1.4-1.4 1.4Z"/></svg>
+          <span id="theme-label">Tryb ciemny</span>
+        </button>
+        <a class="header-cta" href="tel:+48532888268">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.47.57 3.6a1 1 0 0 1-.24 1l-2.23 2.2Z"/></svg>
+          <span>Zadzwoń</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ ZAKŁADKA: START ============ -->
+    <section class="tab-panel is-active" id="start" data-panel="start" aria-label="Strona główna">
+      <div class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Dejanex · Policzna, Czarnolas, Zwoleń i okolice</p>
+            <h1>Prąd, automatyka<br><span>i trwałość na lata</span></h1>
+            <p class="lead">Robimy to, co najważniejsze: solidnie, porządnie i z szacunkiem do Twojego domu. Wykonujemy i modernizujemy instalacje elektryczne, podłączamy smart home, automatyki bram, domofony oraz monitoring — żeby wszystko działało bezpiecznie przez długie lata.</p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary" data-tab="realizacje">Zobacz realizacje</button>
+              <a class="btn btn-ghost" href="tel:+48532888268">Zadzwoń i zapytaj</a>
+            </div>
+            <ul class="hero-facts" aria-label="Na czym nam zależy">
+              <li><strong>Solidnie</strong><span>Zgodnie ze sztuką</span></li>
+              <li><strong>Porządnie</strong><span>Bez pośpiechu i bałaganu</span></li>
+              <li><strong>Na lata</strong><span>Trwałe rozwiązania</span></li>
+            </ul>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-card">
+              <span class="hero-card-tag">Dejanex</span>
+              <div class="hero-card-logo"><img src="assets/logo.png" alt="Logo Dejanex"></div>
+              <p class="hero-card-title">Spokój wynikający z porządnej roboty</p>
+              <p class="hero-card-caption">Dokładnie podłączone, czysto wykonane i gotowe służyć latami.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container section" id="o-nas">
+        <div class="section-head">
+          <p class="eyebrow">Czym się zajmujemy</p>
+          <h2>Usługi elektryczne w jednym miejscu</h2>
+          <p class="section-intro">Od instalacji po smart home i monitoring. Każde zlecenie traktujemy jak własny dom — starannie, przewidywalnie i z myślą o trwałości.</p>
+        </div>
+        <div class="cards-3">
+          <article class="service-card">
+            <span class="service-num">01</span>
+            <h3>Instalacje elektryczne</h3>
+            <p>Nowe instalacje i przyłącza wykonane porządnie, zgodnie ze sztuką i z myślą o bezpieczeństwie domowników.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-num">02</span>
+            <h3>Modernizacja instalacji</h3>
+            <p>Stare instalacje i rozdzielnice wymieniamy na sprawne, bezpieczne rozwiązania — bez zbędnego bałaganu.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-num">03</span>
+            <h3>Smart home</h3>
+            <p>Wygodne sterowanie światłem, ogrzewaniem i urządzeniami. Prosto, żeby naprawdę pomagało na co dzień.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-num">04</span>
+            <h3>Automatyka bram</h3>
+            <p>Napędy i sterowanie do bram wjazdowych montowane dokładnie, żeby działały płynnie przez wiele lat.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-num">05</span>
+            <h3>Domofony</h3>
+            <p>Domofony i wideodomofony podłączone solidnie, aby kontakt z domem był prosty i pewny każdego dnia.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-num">06</span>
+            <h3>Monitoring</h3>
+            <p>Kamery i monitoring ustawione z głową, żeby dom albo firma były dobrze zabezpieczone.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="band">
+        <div class="container band-inner">
+          <div class="section-head section-head--left">
+            <p class="eyebrow">Jak pracujemy</p>
+            <h2>Spokojnie, uczciwie i do końca</h2>
+          </div>
+          <ol class="steps">
+            <li><span>1</span><div><h3>Rozmowa bez zobowiązań</h3><p>Dzwonisz, opowiadasz, czego potrzebujesz — doradzamy jak najprościej i najrozsądniej.</p></div></li>
+            <li><span>2</span><div><h3>Ustalenia przed pracą</h3><p>Wiadomo, co robimy, kiedy i w jakim zakresie. Bez niespodzianek i niedomówień.</p></div></li>
+            <li><span>3</span><div><h3>Porządne wykonanie</h3><p>Pracujemy starannie, sprzątamy po sobie i zostawiamy instalację na lata.</p></div></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="container section" id="zasieg">
+        <div class="section-head">
+          <p class="eyebrow">Gdzie działamy</p>
+          <h2>Jesteśmy blisko Ciebie</h2>
+          <p class="section-intro">Dojeżdżamy do klientów w całym regionie. Jeśli nie widzisz swojej miejscowości, zadzwoń — często i tak możemy pomóc.</p>
+        </div>
+        <ul class="places" aria-label="Miejsca działania">
+          <li>Policzna</li>
+          <li>Czarnolas</li>
+          <li>Zwoleń</li>
+          <li>Kozienice</li>
+          <li>Pionki</li>
+          <li>Radom</li>
+          <li>Puławy</li>
+          <li>Lublin</li>
+          <li>i okolice</li>
+        </ul>
+      </div>
+
+      <div class="container section section--contact" id="kontakt">
+        <div class="contact-box">
+          <div>
+            <p class="eyebrow">Kontakt</p>
+            <h2>Zadzwoń — porozmawiajmy o Twoim zleceniu</h2>
+            <p class="contact-lead">Zadzwoń pod jeden z numerów i opowiedz spokojnie, czego potrzebujesz. Chętnie doradzimy i ustalimy wszystko po ludzku.</p>
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="tel:+48532888268">532 888 268</a>
+              <a class="btn btn-ghost" href="tel:+48534783680">534 783 680</a>
+            </div>
+          </div>
+          <dl class="contact-list">
+            <div><dt>Telefon</dt><dd><a href="tel:+48532888268">532 888 268</a></dd></div>
+            <div><dt>Telefon drugi</dt><dd><a href="tel:+48534783680">534 783 680</a></dd></div>
+            <div><dt>Gdzie działamy</dt><dd>Policzna, Czarnolas, Zwoleń, Kozienice, Pionki, Radom, Puławy, Lublin i okolice</dd></div>
+            <div><dt>Firma</dt><dd>Dejanex — Nowoczesne Usługi Elektryczne<br><span class="contact-owner">Aleksander Deja</span></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ZAKŁADKA: REALIZACJE ============ -->
+    <section class="tab-panel" id="realizacje" data-panel="realizacje" aria-label="Realizacje" hidden>
+      <div class="page-head">
+        <div class="container">
+          <p class="eyebrow">Realizacje Dejanex</p>
+          <h1>Zobacz naszą pracę na filmie</h1>
+          <p class="lead">Same filmy z zleceń — bez porównań i efektów. Obejrzyj, jak wykonujemy instalacje i zobacz efekt naszej pracy.</p>
+        </div>
+      </div>
+
+      <div class="container section">
+        <div class="projects">
+          <article class="project">
+            <div class="video-frame">
+              <video src="assets/realizacja-brama.mp4" controls preload="metadata" playsinline aria-label="Film z realizacji: automatyka bramy wjazdowej"></video>
+            </div>
+            <div class="project-body">
+              <span class="project-tag">Realizacja 01</span>
+              <h2>Automatyka bramy wjazdowej</h2>
+              <p>Montaż i podłączenie napędu do bramy. Starannie wykonane, żeby brama otwierała się płynnie i służyła przez lata.</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="video-frame">
+              <video src="assets/realizacja-kamery.mp4" controls preload="metadata" playsinline aria-label="Film z realizacji: monitoring wizyjny"></video>
+            </div>
+            <div class="project-body">
+              <span class="project-tag">Realizacja 02</span>
+              <h2>Monitoring wizyjny</h2>
+              <p>Montaż i konfiguracja kamer wokół posesji. Porządnie podłączone i ustawione tak, by dom był dobrze zabezpieczony.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="realizacje-cta">
+          <div>
+            <h2>Masz podobne zlecenie?</h2>
+            <p>Zadzwoń i opowiedz, co chcesz wykonać albo unowocześnić. Doradzimy i ustalimy wszystko spokojnie.</p>
+          </div>
+          <button type="button" class="btn btn-primary" data-go-contact>Przejdź do kontaktu</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span data-year>2026</span> Dejanex — Aleksander Deja</span>
+      <span>Policzna · Czarnolas · Zwoleń · Kozienice · Pionki · Radom · Puławy · Lublin i okolice · <a href="tel:+48532888268">532 888 268</a> · <a href="tel:+48534783680">534 783 680</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
