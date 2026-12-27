@@ -45,11 +45,28 @@
     el.addEventListener('click', goToContact);
   });
 
-  // Głębokie linki: #realizacje otwiera od razu zakładkę, #kontakt przewija do kontaktu
-  if (location.hash === '#realizacje') showTab('realizacje', { updateHash: false, scroll: false });
+  // Miniaturka filmu na Start otwiera właściwy film w zakładce Realizacje
+  document.querySelectorAll('[data-open-film]').forEach((el) => {
+    el.addEventListener('click', () => {
+      showTab('realizacje', { updateHash: false, scroll: false });
+      history.replaceState(null, '', '#' + el.dataset.openFilm);
+      const target = document.getElementById(el.dataset.openFilm);
+      if (target) target.scrollIntoView({ block: 'start' });
+    });
+  });
+
+  // Głębokie linki: #realizacje / #realizacja-N otwierają zakładkę, #kontakt przewija do kontaktu
+  function goToFilm(id) {
+    showTab('realizacje', { updateHash: false, scroll: false });
+    const target = document.getElementById(id);
+    if (target) target.scrollIntoView({ block: 'start' });
+  }
+  if (location.hash === '#realizacje' || /^#realizacja-[12]$/.test(location.hash)) {
+    goToFilm(location.hash.slice(1));
+  }
   if (location.hash === '#kontakt') goToContact();
   window.addEventListener('hashchange', () => {
-    if (location.hash === '#realizacje') showTab('realizacje', { updateHash: false });
+    if (location.hash === '#realizacje' || /^#realizacja-[12]$/.test(location.hash)) goToFilm(location.hash.slice(1));
     else if (location.hash === '#start') showTab('start', { updateHash: false });
   });
 
