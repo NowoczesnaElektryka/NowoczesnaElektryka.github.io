@@ -153,25 +153,6 @@
         </ul>
       </div>
 
-      <div class="container section" id="filmy">
-        <div class="section-head">
-          <p class="eyebrow">Realizacje na filmie</p>
-          <h2>Zobacz nasze zlecenia</h2>
-        </div>
-        <div class="thumb-grid">
-          <button type="button" class="thumb-card" data-open-film="realizacja-1" aria-label="Otwórz film: Realizacja 01, Automatyka bramy">
-            <img src="assets/miniatura-brama.jpg" alt="">
-            <span class="thumb-play" aria-hidden="true">▶</span>
-            <span class="thumb-label"><small>Realizacja 01</small><strong>Automatyka bramy</strong></span>
-          </button>
-          <button type="button" class="thumb-card" data-open-film="realizacja-2" aria-label="Otwórz film: Realizacja 02, Monitoring">
-            <img src="assets/miniatura-kamery.jpg" alt="">
-            <span class="thumb-play" aria-hidden="true">▶</span>
-            <span class="thumb-label"><small>Realizacja 02</small><strong>Monitoring</strong></span>
-          </button>
-        </div>
-      </div>
-
       <div class="container section section--contact" id="kontakt">
         <div class="contact-box">
           <div>
@@ -206,21 +187,21 @@
         <div class="projects">
           <article class="project" id="realizacja-1">
             <div class="video-frame">
-              <video src="assets/realizacja-brama.mp4" controls preload="metadata" playsinline aria-label="Film z realizacji: Realizacja 01, Automatyka bramy wjazdowej"></video>
-            </div>
-            <div class="project-body">
-              <span class="project-tag">Realizacja 01</span>
-              <h2>Automatyka bramy wjazdowej</h2>
+              <button type="button" class="film-thumb" data-play-film="assets/realizacja-brama.mp4" aria-label="Odtwórz film: Realizacja 01, Automatyka bramy wjazdowej">
+                <img src="assets/miniatura-brama.jpg" alt="">
+                <span class="film-play" aria-hidden="true">▶</span>
+                <span class="film-label"><small>Realizacja 01</small><strong>Automatyka bramy wjazdowej</strong></span>
+              </button>
             </div>
           </article>
 
           <article class="project" id="realizacja-2">
             <div class="video-frame">
-              <video src="assets/realizacja-kamery.mp4" controls preload="metadata" playsinline aria-label="Film z realizacji: Realizacja 02, Monitoring wizyjny"></video>
-            </div>
-            <div class="project-body">
-              <span class="project-tag">Realizacja 02</span>
-              <h2>Monitoring wizyjny</h2>
+              <button type="button" class="film-thumb" data-play-film="assets/realizacja-kamery.mp4" aria-label="Odtwórz film: Realizacja 02, Monitoring wizyjny">
+                <img src="assets/miniatura-kamery.jpg" alt="">
+                <span class="film-play" aria-hidden="true">▶</span>
+                <span class="film-label"><small>Realizacja 02</small><strong>Monitoring wizyjny</strong></span>
+              </button>
             </div>
           </article>
         </div>

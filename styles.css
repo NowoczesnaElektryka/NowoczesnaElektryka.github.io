@@ -329,72 +329,6 @@ html[data-theme="dark"] .service-num { color: var(--accent); }
 .contact-list a { text-decoration: none; }
 .contact-list a:hover { color: var(--accent-text); }
 html[data-theme="dark"] .contact-list a:hover { color: var(--accent); }
-/* Miniatury filmów na zakładce Start */
-.thumb-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 320px));
-  justify-content: center;
-  gap: 24px;
-}
-.thumb-card {
-  position: relative;
-  display: block;
-  width: 100%;
-  aspect-ratio: 9 / 16;
-  padding: 0;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  overflow: hidden;
-  background: #101010;
-  color: #ffffff;
-  text-align: left;
-  box-shadow: var(--shadow);
-}
-.thumb-card img { width: 100%; height: 100%; object-fit: cover; }
-.thumb-card::after {
-  content: "";
-  position: absolute;
-  inset: auto 0 0;
-  height: 45%;
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, .88));
-  pointer-events: none;
-}
-.thumb-card:hover { border-color: var(--accent); }
-.thumb-play {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  margin: -28px 0 0 -28px;
-  width: 56px;
-  height: 56px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--accent);
-  color: #101010;
-  font-size: 20px;
-  padding-left: 4px;
-  z-index: 1;
-}
-.thumb-label {
-  position: absolute;
-  left: 18px;
-  right: 18px;
-  bottom: 18px;
-  z-index: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-.thumb-label small {
-  color: var(--accent);
-  font-size: 11px;
-  font-weight: 850;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-}
-.thumb-label strong { font-size: 18px; line-height: 1.25; }
-
 /* Nagłówek zakładki Realizacje */
 .page-head {
   background: var(--band-bg);
@@ -403,9 +337,8 @@ html[data-theme="dark"] .contact-list a:hover { color: var(--accent); }
 }
 .page-head .eyebrow { color: var(--accent); }
 .page-head h1 { font-size: clamp(30px, 4.5vw, 48px); }
-.page-head .lead { color: var(--band-soft); }
 
-/* Same filmy z realizacji */
+/* Miniaturki filmów z realizacji */
 .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .project {
   scroll-margin-top: 96px;
@@ -430,18 +363,62 @@ html[data-theme="dark"] .contact-list a:hover { color: var(--accent); }
   height: 100%;
   object-fit: contain;
 }
-.project-body { width: 100%; padding: 22px 4px 4px; }
-.project-tag {
-  display: inline-block;
-  color: var(--accent-text);
+.film-thumb {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: #101010;
+  color: #ffffff;
+  text-align: left;
+}
+.film-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.film-thumb::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 45%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, .88));
+  pointer-events: none;
+}
+.film-thumb:hover .film-play { background: #ff7d21; }
+.film-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: -28px 0 0 -28px;
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #101010;
+  font-size: 20px;
+  padding-left: 4px;
+  z-index: 1;
+}
+.film-label {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 18px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.film-label small {
+  color: var(--accent);
   font-size: 11px;
   font-weight: 850;
   letter-spacing: .1em;
   text-transform: uppercase;
-  margin-bottom: 8px;
 }
-html[data-theme="dark"] .project-tag { color: var(--accent); }
-.project-body h2 { font-size: clamp(21px, 2.4vw, 26px); }
+.film-label strong { font-size: 18px; line-height: 1.25; }
 
 .realizacje-cta {
   display: flex;
@@ -473,8 +450,7 @@ html[data-theme="dark"] .project-tag { color: var(--accent); }
 html[data-theme="dark"] .footer-inner a:hover { color: var(--accent); }
 
 @media (max-width: 860px) {
-  .hero-inner, .contact-box, .projects, .thumb-grid { grid-template-columns: 1fr; }
-  .thumb-grid { justify-items: center; }
+  .hero-inner, .contact-box, .projects { grid-template-columns: 1fr; }
   .hero-visual { justify-content: flex-start; }
   .cards-3, .steps { grid-template-columns: 1fr; }
   .contact-list { border-left: 0; border-top: 1px solid var(--line); padding: 24px 0 0; }

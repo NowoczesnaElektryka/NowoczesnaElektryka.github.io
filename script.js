@@ -45,13 +45,18 @@
     el.addEventListener('click', goToContact);
   });
 
-  // Miniaturka filmu na Start otwiera właściwy film w zakładce Realizacje
-  document.querySelectorAll('[data-open-film]').forEach((el) => {
+  // Kliknięcie miniaturki uruchamia odpowiedni film w tym samym miejscu
+  document.querySelectorAll('[data-play-film]').forEach((el) => {
     el.addEventListener('click', () => {
-      showTab('realizacje', { updateHash: false, scroll: false });
-      history.replaceState(null, '', '#' + el.dataset.openFilm);
-      const target = document.getElementById(el.dataset.openFilm);
-      if (target) target.scrollIntoView({ block: 'start' });
+      const frame = el.parentElement;
+      const video = document.createElement('video');
+      video.src = el.dataset.playFilm;
+      video.controls = true;
+      video.playsInline = true;
+      video.preload = 'auto';
+      video.setAttribute('aria-label', el.getAttribute('aria-label'));
+      frame.replaceChildren(video);
+      video.play().catch(() => {});
     });
   });
 
