@@ -261,6 +261,7 @@ html[data-theme="dark"] .service-num { color: var(--accent); }
 /* Pasek "jak pracujemy" */
 .band { background: var(--band-bg); color: var(--band-text); padding-block: 76px; }
 .band .eyebrow { color: var(--accent); }
+.band .section-intro { color: var(--band-soft); }
 .steps {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -302,6 +303,12 @@ html[data-theme="dark"] .service-num { color: var(--accent); }
   font-weight: 700;
   font-size: 15px;
 }
+.local-service-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
 
 /* Kontakt */
 .contact-box {
@@ -337,6 +344,12 @@ html[data-theme="dark"] .contact-list a:hover { color: var(--accent); }
 }
 .page-head .eyebrow { color: var(--accent); }
 .page-head h1 { font-size: clamp(30px, 4.5vw, 48px); }
+.page-head .local-intro {
+  max-width: 760px;
+  margin: 18px 0 0;
+  color: var(--band-soft);
+  font-size: clamp(16px, 1.8vw, 18px);
+}
 
 /* Miniaturki filmów z realizacji */
 .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }

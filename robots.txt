@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://NowoczesnaElektryka.github.io/sitemap.xml
