@@ -66,12 +66,12 @@
     const target = document.getElementById(id);
     if (target) target.scrollIntoView({ block: 'start' });
   }
-  if (location.hash === '#realizacje' || /^#realizacja-[12]$/.test(location.hash)) {
+  if (location.hash === '#realizacje' || /^#realizacja-\d+$/.test(location.hash)) {
     goToFilm(location.hash.slice(1));
   }
   if (location.hash === '#kontakt') goToContact();
   window.addEventListener('hashchange', () => {
-    if (location.hash === '#realizacje' || /^#realizacja-[12]$/.test(location.hash)) goToFilm(location.hash.slice(1));
+    if (location.hash === '#realizacje' || /^#realizacja-\d+$/.test(location.hash)) goToFilm(location.hash.slice(1));
     else if (location.hash === '#start') showTab('start', { updateHash: false });
   });
 
